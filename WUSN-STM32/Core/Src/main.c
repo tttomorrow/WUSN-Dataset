@@ -14,16 +14,16 @@
 /* -------------------- Sink WiFi/TCP 配置 -------------------- */
 #if NODE_ENABLE_WIFI
 #ifndef WIFI_SERVER_IP
-#define WIFI_SERVER_IP "192.168.31.121"
+#define WIFI_SERVER_IP "xxxxxxxxxx"
 #endif
 #ifndef WIFI_SERVER_PORT
 #define WIFI_SERVER_PORT "60000"
 #endif
 #ifndef WIFI_SSID
-#define WIFI_SSID "Wireless Weak-link Network"
+#define WIFI_SSID "xxxxxxxxxxx"
 #endif
 #ifndef WIFI_PASSWORD
-#define WIFI_PASSWORD "18239778101"
+#define WIFI_PASSWORD "xxxxxxxxxx"
 #endif
 #endif
 
